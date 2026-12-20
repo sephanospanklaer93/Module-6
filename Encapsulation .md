@@ -1,44 +1,40 @@
-# 🐍 Python OOP: Encapsulation with Private Members
+# 🐟 Method Overriding-Fish and Shark Class Inheritance in Python
 
-## 🎯 AIM
+## 🧠 AIM:
+To write a Python program that demonstrates class inheritance by creating a parent class `Fish` with a method `type`, and a child class `Shark` that overrides the `type` method.
 
-To implement **Encapsulation** in Python by defining a class `Rectangle` with **private member variables** `__length` and `__breadth`.
+## 📋 ALGORITHM:
 
----
+1. Define the `Fish` class with a method named `type()` that prints `"fish"`.
+2. Define the `Shark` class as a subclass of `Fish`, and override the `type()` method to print `"shark"`.
+3. Create an instance of the `Fish` class named `obj_goldfish`.
+4. Create an instance of the `Shark` class named `obj_hammerhead`.
+5. Use a `for` loop to iterate over both objects.
+6. Within the loop, call the `type()` method using the loop variable.
+7. Output will demonstrate method overriding: printing `"fish"` and `"shark"` accordingly.
 
-## 🧠 ALGORITHM
-
-1. **Define the Class**:
-   - Create a class `Rectangle` with two private attributes: `__length` and `__breadth`.
-
-2. **Initialize Variables**:
-   - Use the `__init__()` constructor to set initial values for `__length` and `__breadth`.
-
-3. **Print Values**:
-   - Display the private variables from within the class to demonstrate access.
-
-4. **Instantiate the Object**:
-   - Create an object of the `Rectangle` class to trigger the constructor.
-
----
-
-## 💻 Program
-``` text 
-class Rectangle:
-    def __init__(self, length, breadth):
-        self.__length = length
-        self.__breadth = breadth
-
-    def display(self):
-        print("Length:", self.__length)
-        print("Breadth:", self.__breadth)
+## 💻 PROGRAM:
+``` text
+class Fish:
+    def type(self):
+        print("fish")
 
 
-obj = Rectangle(10, 5)
-obj.display()
+class Shark(Fish):
+    def type(self):
+        print("shark")
+
+
+obj_goldfish = Fish()
+obj_hammerhead = Shark()
+
+for obj in (obj_goldfish, obj_hammerhead):
+    obj.type()
 ```
-## Output
-Length: 10
-Breadth: 5
-## Result
-Thus, the Python program to implement Encapsulation using private member variables __length and __breadth in the Rectangle class was executed successfully.
+## OUTPUT
+``` text
+fish
+shark
+```
+## RESULT
+Thus, the Python program to demonstrate Inheritance and Method Overriding using the parent class Fish and child class Shark was executed successfully.
